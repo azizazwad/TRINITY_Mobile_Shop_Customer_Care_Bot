@@ -14,7 +14,7 @@ the internet, a payment service, a database or any AI service.
 | Contact number | 01712345678 |
 | Opening hours | 9:00 AM - 12:00 AM (Midnight) |
 | Weekly holiday | Wednesday |
-| Owners / team members | Zihadul Islam Alif (01812345678), Aziz Azwad (01912345678), Rony Sarkar (01612345678) |
+| Owners / team members | Zihadul Islam Alif (01575078966), Aziz Azwad (01786-327547), Rony Sarkar (01889-895841) |
 
 All contact numbers are fictional demonstration numbers for this academic project. They are written
 with English digits because the program and the Mikey chatbot are English-only, and the default
