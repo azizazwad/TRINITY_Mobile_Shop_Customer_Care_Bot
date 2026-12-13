@@ -1,9 +1,12 @@
-﻿# Runtime customer and transaction records
+# Runtime customer and transaction records
 *.dat
+*.dat.tmp
+*.bak
 
-# Compiled executable
+# Compiled executables
 *.exe
 /main
+/main_asan
 
 # Local editor settings
 .vscode/
